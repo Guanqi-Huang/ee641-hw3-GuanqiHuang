@@ -1,0 +1,11 @@
+{
+  "baseline": 0.0015,
+  "decoder1_head1": 0.0075,
+  "decoder1_head2": 0.0125,
+  "decoder1_head3": 0.0015,
+  "decoder1_head4": 0.0,
+  "decoder2_head1": 0.0045,
+  "decoder2_head2": 0.0045,
+  "decoder2_head3": 0.0,
+  "decoder2_head4": 0.0155
+}
